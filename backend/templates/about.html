@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="bg-white rounded-lg shadow p-6">
+  <h2 class="text-2xl font-semibold mb-2">About AgriYield</h2>
+  <p class="text-gray-700 mb-4">
+    AgriYield estimates tomato and clementine yields from smartphone images and satellite data,
+    then computes water productivity (kg per m³). This prototype demonstrates image+satellite+AI fusion to support water-smart agriculture.
+  </p>
+
+  <h3 class="font-semibold mt-4">How it works</h3>
+  <ul class="list-disc list-inside text-gray-600 mt-2">
+    <li>Upload photos → image analysis (fruit count, maturity, stress).</li>
+    <li>Satellite data → NDVI, ET₀.</li>
+    <li>Simple fusion model → yield (kg/m²) → water productivity (kg/m³).</li>
+  </ul>
+</div>
+{% endblock %}

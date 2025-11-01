@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="bg-white rounded-lg shadow p-8">
+  <div class="grid md:grid-cols-2 gap-8 items-center">
+    <div>
+      <h1 class="text-3xl font-bold mb-4">AgriYield — Predict yields & value water</h1>
+      <p class="text-gray-700 mb-4">
+        Upload smartphone photos and combine satellite data to estimate tomato and clementine yields,
+        then compute water productivity (kg per m³). Built for quick demonstration and extension.
+      </p>
+
+      <div class="mt-6 grid sm:grid-cols-2 gap-3">
+        <a href="/yield-predictor" class="block bg-blue-600 text-white rounded px-4 py-3 text-center hover:bg-blue-700">📸 Yield Predictor</a>
+        <a href="/water-productivity" class="block bg-green-600 text-white rounded px-4 py-3 text-center hover:bg-green-700">💧 Water Productivity</a>
+        <a href="/about" class="block bg-gray-600 text-white rounded px-4 py-3 text-center hover:bg-gray-700">ℹ️ About</a>
+      </div>
+    </div>
+
+    <div>
+      <img src="{{ url_for('static', filename='images/logo.png') }}" alt="illustration" class="rounded shadow" />
+    </div>
+  </div>
+</section>
+{% endblock %}

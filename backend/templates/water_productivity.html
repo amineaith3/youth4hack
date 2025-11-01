@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="bg-white rounded-lg shadow p-6">
+  <h2 class="text-2xl font-semibold mb-2">Water Productivity</h2>
+  <p class="text-sm text-gray-600 mb-4">Compute kg per m³ using a yield estimate and satellite ET₀.</p>
+
+  <div class="grid md:grid-cols-2 gap-6">
+    <div>
+      <label class="block text-sm font-medium">Yield (kg/m²)</label>
+      <input id="yield" type="number" step="0.001" class="mt-1 block w-full rounded border p-2" placeholder="e.g. 7.2">
+
+      <label class="block text-sm font-medium mt-3">Latitude</label>
+      <input id="lat" type="text" class="mt-1 block w-full rounded border p-2" placeholder="30.3">
+
+      <label class="block text-sm font-medium mt-3">Longitude</label>
+      <input id="lon" type="text" class="mt-1 block w-full rounded border p-2" placeholder="-9.4">
+
+      <label class="block text-sm font-medium mt-3">Period (days)</label>
+      <input id="period" type="number" value="30" class="mt-1 block w-full rounded border p-2">
+
+      <button id="computeBtn" class="mt-4 bg-green-600 text-white px-4 py-2 rounded">Compute</button>
+    </div>
+
+    <div>
+      <div id="loading2" class="hidden text-green-600">Computing…</div>
+      <div id="resultCard2" class="hidden bg-gray-50 p-4 rounded border">
+        <h3 class="font-semibold">Result</h3>
+        <pre id="debug2" class="text-xs text-gray-500 mt-2 overflow-auto"></pre>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
